@@ -1,0 +1,14 @@
+// SERVER 1-8 (masing-masing di BIN TERPISAH):
+
+// FORMAT 1: SERVER KOSONG
+null
+
+// FORMAT 2: SERVER TERISI
+{
+  "sender": {
+    "number": "628123456789",      // Nomor user (62xxxx)
+    "timestamp": 1700000000000     // Waktu request (milliseconds)
+  },
+  "verificationCode": null,        // Kode verifikasi (null / "ABC123XY")
+  "status": "pending"              // Status: "pending" / "connected"
+}
